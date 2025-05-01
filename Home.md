@@ -4,7 +4,8 @@ Graduate mentor: Tanishq Bhatia
 Faculty mentor: Calina Copos
 
 TODO list:
-<p> **Week 1**:
+
+**Week 1**:
 * Jot down 4-5 aims of the project. Discuss the aims in your group and agree on 3 common aims and decide who will take lead on which aim.
 * Read Sections 1-3 in the [Hughes et al. paper](https://arxiv.org/pdf/2410.12213). What is this mathematical paper concerned with? Who was the first mathematician to think about pattern formation? What equations are proposed? Why are there two sets of equations? What do each of the terms in the equations mean -- who are the unknowns variables? What is done in section 3? Why is this an important section and how could this help your work?
 * Read the entire [Michaud et al. paper](https://rupress.org/jcb/article/221/8/e202203017/213290/A-versatile-cortical-pattern-forming-circuit-based). Where do patterns show up? Why do patterns show up? Are the patterns important for this biological process? What are their governing equations? What do each of the terms in the equations mean -- who are the unknowns variables?
@@ -15,11 +16,18 @@ TODO list:
 * Document and upload your code to Github
 * Complete end-of-the-week reflection
 * Complete/alter as needed the todo list for week 2
+
 **Week 2**:
 * Read lecture notes on stability analysis for pattern formation
-Week 3
-Week 4
-Week 5
-Week 6
-Week 7
-Week 8
+
+**Week 3**:
+
+**Week 4**:
+
+**Week 5**:
+
+**Week 6**:
+
+**Week 7**:
+
+**Week 8**:
