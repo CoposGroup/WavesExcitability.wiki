@@ -1,0 +1,25 @@
+Welcome to the Waves, Pattern Formation and Excitability REU 2025 Wiki!
+Team members: Kaan Volkan, Neil Gabrielson, Naiwen Wang
+Graduate mentor: Tanishq Bhatia
+Faculty mentor: Calina Copos
+
+TODO list:
+**Week 1**:
+* Jot down 4-5 aims of the project. Discuss the aims in your group and agree on 3 common aims and decide who will take lead on which aim.
+* Read Sections 1-3 in the Hughes et al. paper: https://arxiv.org/pdf/2410.12213. What is this mathematical paper concerned with? Who was the first mathematician to think about pattern formation? What equations are proposed? Why are there two sets of equations? What do each of the terms in the equations mean -- who are the unknowns variables? What is done in section 3? Why is this an important section and how could this help your work?
+* Read the entire Michaud et al. paper: https://rupress.org/jcb/article/221/8/e202203017/213290/A-versatile-cortical-pattern-forming-circuit-based. Where do patterns show up? Why do patterns show up? Are the patterns important for this biological process? What are their governing equations? What do each of the terms in the equations mean -- who are the unknowns variables?
+* Numerically solve Michaud et al.'s pattern formation system (Eq. 3) with their boundary conditions, initial conditions, and parameters provided in Table S1. Do you observe the same patterns they shown in Video 11.
+* Similarly implement and solve Hughes et al.'s simpler model (Eq. 2.1a-b). What do you expect to see? Then move to their more complex model (Eq. 2.2a-c). What is gained from this complexity?
+* Generate sample figures and movies; upload into Overleaf documet
+* Discuss how to ensure reproducibility of the generated figures -- I'd like you to think about what piece of code and data you need to make these figures and videos again but for example with a different color scheme? Ensure that steps are taken for reproducibility.
+* Document and upload your code to Github
+* Complete end-of-the-week reflection
+* Complete/alter as needed the todo list for week 2
+**Week 2**:
+* Read lecture notes on stability analysis for pattern formation
+Week 3
+Week 4
+Week 5
+Week 6
+Week 7
+Week 8
