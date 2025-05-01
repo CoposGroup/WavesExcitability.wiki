@@ -1,7 +1,10 @@
-Welcome to the Waves, Pattern Formation and Excitability REU 2025 Wiki!
-Team members: Kaan Volkan, Neil Gabrielson, Naiwen Wang
-Graduate mentor: Tanishq Bhatia
-Faculty mentor: Calina Copos
+Welcome to the **Waves, Pattern Formation and Excitability** REU 2025 Wiki!
+
+**Team members**: Kaan Volkan, Neil Gabrielson, Naiwen Wang
+
+**Graduate mentor**: Tanishq Bhatia
+
+**Faculty mentor**: Calina Copos
 
 TODO list:
 
