@@ -9,7 +9,7 @@ Welcome to the **Waves, Pattern Formation and Excitability** REU 2025 Wiki!
 TODO list:
 
 **Week 1**:
-* Jot down 4-5 aims of the project. Discuss the aims in your group and agree on 3 common aims and decide who will take lead on which aim.
+* Discuss the aims in your group and agree on 3 common aims and decide who will take lead on which aim.
 * Read Sections 1-3 in the [Hughes et al. paper](https://arxiv.org/pdf/2410.12213). What is this mathematical paper concerned with? Who was the first mathematician to think about pattern formation? What equations are proposed? Why are there two sets of equations? What do each of the terms in the equations mean -- who are the unknowns variables? What is done in section 3? Why is this an important section and how could this help your work?
 * Read the entire [Michaud et al. paper](https://rupress.org/jcb/article/221/8/e202203017/213290/A-versatile-cortical-pattern-forming-circuit-based). Where do patterns show up? Why do patterns show up? Are the patterns important for this biological process? What are their governing equations? What do each of the terms in the equations mean -- who are the unknowns variables?
 * Numerically solve Michaud et al.'s pattern formation system (Eq. 3) with their boundary conditions, initial conditions, and parameters provided in Table S1. Do you observe the same patterns they shown in Video 11.
