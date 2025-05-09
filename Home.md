@@ -21,6 +21,8 @@ TODO list:
 * Complete/alter as needed the todo list for week 2
 
 **Week 2**:
+* Record all equations in further details by Jupyter Markdown cells, and upload to github.
+* Update the overleaf with results.
 * Read lecture notes on stability analysis for pattern formation
 * Read the mori paper and generate the overleaf glossary document. Maybe, also try to code the Mori paper equations.
 
