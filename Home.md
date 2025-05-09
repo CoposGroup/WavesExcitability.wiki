@@ -22,6 +22,7 @@ TODO list:
 
 **Week 2**:
 * Read lecture notes on stability analysis for pattern formation
+* Hello, edit test
 
 **Week 3**:
 
