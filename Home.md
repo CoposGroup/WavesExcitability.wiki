@@ -26,7 +26,7 @@ TODO list:
 * Read lecture notes on stability analysis for pattern formation
 * Read the mori paper and generate the overleaf glossary document. Maybe, also try to code the Mori paper equations.
 * Preform the linear stability analysis for all models: Vary parameters to inspect the number of solutions
-
+* Answer the model analysis questions from last week
 **Week 3**:
 
 **Week 4**:
