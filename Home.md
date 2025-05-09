@@ -22,7 +22,7 @@ TODO list:
 
 **Week 2**:
 * Read lecture notes on stability analysis for pattern formation
-* Hello, edit test
+* Read the mori paper and generate the overleaf glossary document. Maybe, also try to code the Mori paper equations.
 
 **Week 3**:
 
