@@ -24,7 +24,7 @@ TODO list:
 * Record all equations in further details by Jupyter Markdown cells, and upload to github.
 * Update the overleaf with results.
 * Read lecture notes on stability analysis for pattern formation
-* Read the mori paper and generate the overleaf glossary document. Maybe, also try to code the Mori paper equations.
+* Read the [Mori paper](https://www.sciencedirect.com/science/article/pii/S0006349508704442) and generate the overleaf glossary document. Maybe, also try to code the Mori paper equations.
 * Preform the linear stability analysis for all models: Vary parameters to inspect the number of solutions
 * Answer the model analysis questions from last week
 **Week 3**:
