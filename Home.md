@@ -25,6 +25,10 @@ TODO list:
 * Update the overleaf with results.
 * Read lecture notes on stability analysis for pattern formation
 * Read the [Mori paper](https://www.sciencedirect.com/science/article/pii/S0006349508704442) and generate the overleaf glossary document. Maybe, also try to code the Mori paper equations. Reproduce Figure 2 in More using input Stimuli. (Optional) Also, reproduce an animation for figure 3. 
+* Check Experimental hypothesis for Michaud: Increase the production for RT. This could be done via:
+  1. Increase $k_0$ and/or $\alpha$
+  2. Decrease $k_2$
+  3. Decrease $k_3$, $k_4$
 * Perform the linear stability analysis for all models: Vary parameters to inspect the number of solutions
 * Answer the model analysis questions from last week
 * Put all parameters in pandas tables and call from there for documentability
