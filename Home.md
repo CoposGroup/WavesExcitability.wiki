@@ -25,6 +25,7 @@ TODO list:
 * Update the overleaf with results.
 * Read lecture notes on stability analysis for pattern formation
 * Read the [Mori paper](https://www.sciencedirect.com/science/article/pii/S0006349508704442) and generate the overleaf glossary document. Maybe, also try to code the Mori paper equations. Reproduce Figure 2 in More using input Stimuli. (Optional) Also, reproduce an animation for figure 3. 
+  * For refining the mesh, we can do mesh refinement, i.e. run the algorithm for a few steps with dx=1.0 and then decrease for later iterations. 
 * Check Experimental hypothesis for Michaud: Increase the production for RT. This could be done via modifying constants in equation 2:
   1. Increase $k_0$ and/or $\alpha$
   2. Decrease $k_2$
