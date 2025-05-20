@@ -44,6 +44,7 @@ TODO list:
 * Explore Hughes et al. numerically to find both traveling and stationary wave patterns
 * Gain confidence in the numerical results of Michaud et al. 
 * Try decreasing $dX$ to remove the checkered pattern and the stading waves. Use the CFL condition, $dt <  dX^2/D$, where $D$ is the diffusion coefficient 
+* Explore CFL conditions and make sure our Michaud simulation parameters align. Add notes to Overleaf document.
 
 **Week 4**:
 
