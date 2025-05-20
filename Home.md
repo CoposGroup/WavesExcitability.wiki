@@ -43,6 +43,7 @@ TODO list:
 * Sampling parameter space: Sobol (or Latin Hypercube) sampling, classify by pattern, no pattern, type of pattern. 
 * Explore Hughes et al. numerically to find both traveling and stationary wave patterns
 * Gain confidence in the numerical results of Michaud et al. 
+* Try decreasing DX to remove the checkered pattern and the stading waves. 
 
 **Week 4**:
 
