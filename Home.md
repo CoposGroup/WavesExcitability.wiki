@@ -4,7 +4,7 @@ Welcome to the **Waves, Pattern Formation and Excitability** REU 2025 Wiki!
 
 **Graduate mentor**: Tanishq Bhatia
 
-**Faculty mentor**: Calina Copos
+**Faculty mentor**: Calina Copos (Office: Mugar 206K; Lab: Mugar 206A)
 
 TODO list:
 
