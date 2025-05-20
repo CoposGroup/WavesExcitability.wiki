@@ -35,6 +35,12 @@ TODO list:
 * Put all parameters in pandas tables and call from there for documentability
 
 **Week 3**:
+* Read stability analysis notes and implement Geier-Meinhardt Equations from 4-3 notes
+* Prepare slides for midterm presentations
+  * Start by standing and travelling waves
+  * Introduce the equations, maybe a little bit of history
+  * Show if Mori can produce travelling wave or if Michaud can produce standing wave
+* Sampling parameter space: Sobolev sampling, classify by pattern, no pattern, type of pattern. 
 
 **Week 4**:
 
