@@ -40,7 +40,7 @@ TODO list:
   * Start by standing and travelling waves
   * Introduce the equations, maybe a little bit of history
   * Show if Mori can produce travelling wave or if Michaud can produce standing wave
-* Sampling parameter space: Sobolev sampling, classify by pattern, no pattern, type of pattern. 
+* Sampling parameter space: Sobol (or Latin Hypercube) sampling, classify by pattern, no pattern, type of pattern. 
 
 **Week 4**:
 
