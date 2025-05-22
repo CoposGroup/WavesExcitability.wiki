@@ -35,7 +35,7 @@ TODO list:
 * Put all parameters in pandas tables and call from there for documentability
 
 **Week 3**:
-* Read stability analysis notes and implement Geier-Meinhardt Equations from 4-3 notes
+
 * Gain confidence in the numerical results of Michaud et al. 
 * ~~Try decreasing $dX$ to remove the checkered pattern and the stading waves. Use the CFL condition, $dt <  dX^2/D$, where $D$ is the diffusion coefficient~~ 
 * Explore CFL conditions and make sure our Michaud simulation parameters align. Add notes to Overleaf document.
@@ -45,7 +45,7 @@ TODO list:
   * Show if Mori can produce travelling wave or if Michaud can produce standing wave
 
 **Week 4**:
-
+* Read stability analysis notes and implement Geier-Meinhardt Equations from 4-3 notes
 * Sampling parameter space: Sobol (or Latin Hypercube) sampling, classify by pattern, no pattern, type of pattern. 
 * Explore Hughes et al. numerically to find both traveling and stationary wave patterns
 
