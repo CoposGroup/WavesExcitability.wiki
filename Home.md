@@ -45,9 +45,13 @@ TODO list:
   * Show if Mori can produce travelling wave or if Michaud can produce standing wave
 
 **Week 4**:
-* Read stability analysis notes and implement Geier-Meinhardt Equations from 4-3 notes
 * Sampling parameter space: Sobol (or Latin Hypercube) sampling, classify by pattern, no pattern, type of pattern. 
-* Explore Hughes et al. numerically to find both traveling and stationary wave patterns
+* Explore Hughes et al. numerically to find both traveling and stationary wave patterns (can use AUTO package for bifurcation diagrams)
+* $\alpha$ and $k_8$ important for Michaud
+* Find numerical metrics to distinguish travelling and standing waves:
+  * Compare the amplitude and wave width output from the pipeline on standing and travelling wave
+  * Try Vineyards for a michaud video to distinguish standing and travelling waves
+
 
 **Week 5**:
 
